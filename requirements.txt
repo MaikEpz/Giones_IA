@@ -1,0 +1,7 @@
+streamlit
+openai
+langchain
+tiktoken
+python-dotenv
+pinecone-client
+google-api-python-client

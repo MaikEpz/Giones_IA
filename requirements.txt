@@ -1,6 +1,7 @@
 streamlit
 openai
 langchain
+langchain-community
 tiktoken
 python-dotenv
 pinecone-client
